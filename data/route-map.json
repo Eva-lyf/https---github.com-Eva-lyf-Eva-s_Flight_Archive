@@ -1,0 +1,17 @@
+{
+  "origin": {
+    "airport": "EWR",
+    "lon": -74.1745,
+    "lat": 40.6895
+  },
+  "destination": {
+    "airport": "LAX",
+    "lon": -118.4085,
+    "lat": 33.9416
+  },
+  "projection": "Orthographic-style, central longitude -98, central latitude 36; simplified geometry",
+  "outline": "simplified contiguous-US silhouette",
+  "route": "illustrative curved path, not recorded flight track",
+  "zoneBoundaries": "schematic longitude strips at -85, -102, -114; not legal boundary polygons",
+  "interaction": "Right-to-left elapsed-time axis; right is EWR departure, left is LAX arrival."
+}

@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Eva's flight</title><meta name="description" content="A personal archive of flights and the way time expands and contracts in the air."><link rel="stylesheet" href="https://use.typekit.net/nzh2ftj.css"><link rel="stylesheet" href="style.css"></head>
+<body>
+<main id="archive">
+<header class="masthead"><h1>Eva's flight</h1><span>Add your flight <span aria-hidden="true">+</span></span></header>
+<section class="years" aria-label="Flights by year">
+<details class="empty-year"><summary><span class="empty">No flights recorded yet.</span><span>2025</span><span class="toggle" aria-hidden="true"></span></summary></details>
+<details open><summary><span>2026</span><span class="toggle"></span></summary><div id="flight-list"></div></details>
+</section>
+</main>
+<section id="experience" hidden aria-label="Flight experience">
+<canvas id="sky-canvas" aria-hidden="true"></canvas><div class="grain"></div><div id="sleep-static" aria-hidden="true"><canvas id="snow"></canvas></div><canvas id="fibers" aria-label="Vertical glass-light curtain animates only while exploring waking activities"></canvas>
+<header class="detail-header">
+<button id="back" aria-label="Back to flight archive">Eva's flight</button>
+<details id="route-menu"><summary aria-label="Flight details"><span id="route-title"></span></summary>
+<section class="dropdown flight-info" aria-label="Flight details"><div id="flight-facts"></div><div id="total"></div></section></details>
+<details id="timeline-menu"><summary>Timeline</summary>
+<section class="dropdown journal" aria-label="Activity timeline"><p>Estimated activity times</p><ol id="journal-list"></ol></section></details>
+</header>
+<div id="inspect" tabindex="0" role="slider" aria-label="Explore elapsed flight time" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0">
+<div id="guide"><div id="readout"><span id="cursor-time"></span><span id="activity"></span></div></div></div>
+<section id="activities" aria-label="Activities during this journey"></section>
+</section>
+<script src="data/flights.js"></script><script src="app.js"></script>
+<script type="module" src="glass-renderer.js"></script>
+</body></html>

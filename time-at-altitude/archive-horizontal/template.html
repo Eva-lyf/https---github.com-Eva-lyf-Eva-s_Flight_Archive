@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Time at altitude</title><meta name="description" content="A personal archive of flights and the way time expands and contracts in the air."><link rel="stylesheet" href="style.css"></head>
+<body>
+<main id="archive">
+<header class="masthead"><h1>Time at altitude</h1><span>A personal flight archive</span></header>
+<section class="years" aria-label="Flights by year">
+<details><summary><span>2025</span><span class="toggle"></span></summary><p class="empty">No flights recorded yet.</p></details>
+<details open><summary><span>2026</span><span class="toggle"></span></summary><div id="flight-list"></div></details>
+</section>
+<footer class="archive-footer"><span>Different distances. Different senses of time.</span><span>One full line = 24 hours</span></footer>
+</main>
+<section id="experience" hidden aria-label="Flight experience">
+<canvas id="sky-canvas" aria-label="Starlight and a luminous atmospheric horizon"></canvas><div class="grain"></div><canvas id="fibers" aria-label="Light fibers expand during example waking periods and converge during sleep"></canvas>
+<header class="detail-header"><button id="back" aria-label="Back to flight archive">← Archive</button><div id="route-title"></div><button id="motion" aria-pressed="false">Pause motion</button></header>
+<section class="flight-info"><div id="flight-facts"></div><div id="total"></div></section><div class="side-label">Perceived time<span>Expanded / compressed</span></div>
+<div id="inspect" tabindex="0" role="slider" aria-label="Explore elapsed flight time" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0"><div id="guide"><span id="activity"></span><span id="cursor-time"></span><span id="local-clocks"></span></div></div>
+<section id="activities" aria-label="Activities during this journey"></section>
+<footer class="detail-footer"><span id="sky-state"></span><span id="data-note">Illustrative activities · Estimated sky</span></footer>
+</section>
+<script src="data/flights.js"></script><script src="app.js"></script>
+</body></html>
